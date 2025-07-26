@@ -2287,7 +2287,7 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "http://immibis.com/mcmoddl/files/advanced-machines-59.0.2.jar"
+            "link": "https://cdn.tilera.xyz/minecraft/mods/immibis/advanced-machines-59.0.2.jar"
           },
           "meta": {
             "name": "Advanced Machines"
@@ -2304,7 +2304,7 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "http://immibis.com/mcmoddl/files/adv-repulsion-systems-59.0.4.jar"
+            "link": "https://cdn.tilera.xyz/minecraft/mods/immibis/adv-repulsion-systems-59.0.4.jar"
           },
           "meta": {
             "name": "Advanced Repulsion Systems"
@@ -2321,7 +2321,7 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "http://immibis.com/mcmoddl/files/immibis-core-59.1.4.jar"
+            "link": "https://cdn.tilera.xyz/minecraft/mods/immibis/immibis-core-59.1.4.jar"
           },
           "meta": {
             "name": "Immibis Core"
@@ -2338,7 +2338,7 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "http://immibis.com/mcmoddl/files/immibis-peripherals-59.0.3.jar"
+            "link": "https://cdn.tilera.xyz/minecraft/mods/immibis/immibis-peripherals-59.0.3.jar"
           },
           "meta": {
             "name": "Immibis Peripherals"
@@ -2355,7 +2355,7 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "http://immibis.com/mcmoddl/files/liquid-xp-59.0.2.jar"
+            "link": "https://cdn.tilera.xyz/minecraft/mods/immibis/liquid-xp-59.0.2.jar"
           },
           "meta": {
             "name": "Liquid XP"
@@ -2372,7 +2372,7 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "http://immibis.com/mcmoddl/files/tubestuff-59.0.4.jar"
+            "link": "https://cdn.tilera.xyz/minecraft/mods/immibis/tubestuff-59.0.4.jar"
           },
           "meta": {
             "name": "TubeStuff"
