@@ -2232,7 +2232,7 @@
         },
         {
           "file": {
-            "artifact": "appeng:appliedenergistics2:rv3-beta-24",
+            "artifact": "appeng:appliedenergistics2:rv3-beta-25",
             "installer": "internal.dir:mods",
             "repository": "tilera"
           },
