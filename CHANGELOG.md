@@ -1,5 +1,10 @@
-# v3.12.0
-- Added AE2 Stuff
-- Added Wireless Crafting Terminal
-- Added Gravity Gun
-- Updated Redpower
+# v3.13.0
+- Updated AE2
+- Updated Witchery (switched to Master Patch)
+- Fixed some recipes
+- Added MouseTweaks
+- Added CoreTweaks
+- Added Neodymium
+- Added ThaumicEnergistics
+- Added ThaumicHorizons
+- Added ThaumicTinkerer
