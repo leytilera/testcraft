@@ -2848,6 +2848,46 @@
           "type": "mod"
         },
         {
+          "file": {
+            "installer": "internal.dir:mods",
+            "link": "https://github.com/makamys/CoreTweaks/releases/download/0.3.3.2/CoreTweaks-1.7.10-0.3.3.2+nomixin.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-coretweaks",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
+            "link": "https://edge.forgecdn.net/files/2209/265/MouseTweaks-2.4.4-mc1.7.10.jar"
+          },
+          "options": [
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-mousetweaks",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
+            "link": "https://github.com/makamys/Neodymium/releases/download/0.2.5/neodymium-1.7.10-0.2.5+nomixin.jar"
+          },
+          "options": [
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-neodymium",
+          "type": "mod"
+        },
+        {
           "versions": "[1.7.10-10.13.4.1614-1.7.10]",
           "options": [
             "required",
