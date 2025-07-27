@@ -2850,6 +2850,48 @@
         {
           "file": {
             "installer": "internal.dir:mods",
+            "link": "https://edge.forgecdn.net/files/2563/527/thaumicenergistics-1.1.3.0.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-thaumicenergistics",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
+            "link": "https://edge.forgecdn.net/files/6785/715/ThaumicHorizons-1.7.6.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-thaumichorizons",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
+            "link": "https://edge.forgecdn.net/files/2232/793/ThaumicTinkerer-2.5-1.7.10-164.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-thaumictinkerer",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
             "link": "https://github.com/makamys/CoreTweaks/releases/download/0.3.3.2/CoreTweaks-1.7.10-0.3.3.2+nomixin.jar"
           },
           "options": [
