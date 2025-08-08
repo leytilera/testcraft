@@ -1922,46 +1922,6 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "https://edge.forgecdn.net/files/2435/506/VeinMiner-1.7.10-0.36.0.496+28a7f13.jar"
-          },
-          "meta": {
-            "cf-file": "2435506",
-            "name": "VeinMiner",
-            "url": "https://www.curseforge.com/minecraft/mc-mods/veinminer",
-            "cf-project": "67133"
-          },
-          "options": [
-            "required",
-            "client",
-            "server",
-            "included"
-          ],
-          "id": "67133",
-          "type": "mod"
-        },
-        {
-          "file": {
-            "installer": "internal.dir:mods",
-            "link": "https://edge.forgecdn.net/files/2308/375/veinminermodintegration-0.5.1-1.7.10r22+0e0e47b.jar"
-          },
-          "meta": {
-            "cf-file": "2308375",
-            "name": "VeinMiner Mod Integration",
-            "url": "https://www.curseforge.com/minecraft/mc-mods/veinminer-mod-integration",
-            "cf-project": "227576"
-          },
-          "options": [
-            "required",
-            "client",
-            "server",
-            "included"
-          ],
-          "id": "227576",
-          "type": "mod"
-        },
-        {
-          "file": {
-            "installer": "internal.dir:mods",
             "link": "https://edge.forgecdn.net/files/2270/923/WailaHarvestability-mc1.7.10-1.1.6.jar"
           },
           "meta": {
