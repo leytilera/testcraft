@@ -299,26 +299,6 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "https://edge.forgecdn.net/files/2628/991/ABO-MC1.7.10-BC7.1release4.0.10.jar"
-          },
-          "meta": {
-            "cf-file": "2628991",
-            "name": "Additional-Buildcraft-Objects",
-            "url": "https://www.curseforge.com/minecraft/mc-mods/additional-buildcraft-objects",
-            "cf-project": "230250"
-          },
-          "options": [
-            "required",
-            "client",
-            "server",
-            "included"
-          ],
-          "id": "230250",
-          "type": "mod"
-        },
-        {
-          "file": {
-            "installer": "internal.dir:mods",
             "link": "https://edge.forgecdn.net/files/2427/862/logisticspipes-0.9.3.132.jar"
           },
           "meta": {
@@ -554,26 +534,6 @@
             "included"
           ],
           "id": "224791",
-          "type": "mod"
-        },
-        {
-          "file": {
-            "installer": "internal.dir:mods",
-            "link": "https://edge.forgecdn.net/files/2272/835/BuildcraftAdditions-1.7.10-2.2.5.jar"
-          },
-          "meta": {
-            "cf-file": "2272835",
-            "name": "Buildcraft Additions",
-            "url": "https://www.curseforge.com/minecraft/mc-mods/buildcraft-additions",
-            "cf-project": "221014"
-          },
-          "options": [
-            "required",
-            "client",
-            "server",
-            "included"
-          ],
-          "id": "221014",
           "type": "mod"
         },
         {
