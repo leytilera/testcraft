@@ -2812,6 +2812,20 @@
         {
           "file": {
             "installer": "internal.dir:mods",
+            "link": "https://cdn.modrinth.com/data/YhmgMVyu/versions/sDnmimXy/aether-1.7.10-v1.1.2.5.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-aether",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
             "link": "https://github.com/makamys/CoreTweaks/releases/download/0.3.3.2/CoreTweaks-1.7.10-0.3.3.2+nomixin.jar"
           },
           "options": [
