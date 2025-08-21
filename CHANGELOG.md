@@ -1,10 +1,8 @@
-# v3.13.0
-- Updated AE2
-- Updated Witchery (switched to Master Patch)
-- Fixed some recipes
-- Added MouseTweaks
-- Added CoreTweaks
-- Added Neodymium
-- Added ThaumicEnergistics
-- Added ThaumicHorizons
-- Added ThaumicTinkerer
+# v4.0.0
+- Removed VeinMiner
+- Removed Buildcraft Additions
+- Removed Additional Buildcraft Objects
+- Added Aether
+- Added Betweenlands
+- Added Natura
+- Added NotEnoughCats

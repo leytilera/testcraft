@@ -2854,6 +2854,20 @@
         {
           "file": {
             "installer": "internal.dir:mods",
+            "link": "https://edge.forgecdn.net/files/5881/330/NotEnoughPets-1.7.10-2.4.1.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-notenoughcats",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
             "link": "https://github.com/makamys/CoreTweaks/releases/download/0.3.3.2/CoreTweaks-1.7.10-0.3.3.2+nomixin.jar"
           },
           "options": [
