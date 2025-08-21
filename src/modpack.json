@@ -1502,26 +1502,6 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "https://edge.forgecdn.net/files/2280/733/ProjectRed-1.7.10-4.7.0pre12.95-Lighting.jar"
-          },
-          "meta": {
-            "cf-file": "2280733",
-            "name": "Project Red - Illumination",
-            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-illumination",
-            "cf-project": "229046"
-          },
-          "options": [
-            "required",
-            "client",
-            "server",
-            "included"
-          ],
-          "id": "229046",
-          "type": "mod"
-        },
-        {
-          "file": {
-            "installer": "internal.dir:mods",
             "link": "https://edge.forgecdn.net/files/2280/734/ProjectRed-1.7.10-4.7.0pre12.95-Mechanical.jar"
           },
           "meta": {
@@ -2681,20 +2661,6 @@
             "included"
           ],
           "id": "mod-pccompat",
-          "type": "mod"
-        },
-        {
-          "file": {
-            "installer": "internal.dir:mods",
-            "link": "https://cdn.tilera.xyz/minecraft/mods/projectblue/ProjectBlue-1.1.6-mc1.7.10.jar"
-          },
-          "options": [
-            "server",
-            "client",
-            "required",
-            "included"
-          ],
-          "id": "mod-projectblue",
           "type": "mod"
         },
         {

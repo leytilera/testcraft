@@ -2,6 +2,8 @@
 - Removed VeinMiner
 - Removed Buildcraft Additions
 - Removed Additional Buildcraft Objects
+- Removed ProjectRed Illumination
+- Removed ProjectBlue (will be readded later)
 - Added Aether
 - Added Betweenlands
 - Added Natura
