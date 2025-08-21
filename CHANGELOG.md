@@ -10,3 +10,4 @@
 - Added NotEnoughCats
 - Added Mo Creatures
 - Added BadMobs
+- Added Et Futurum Requiem
