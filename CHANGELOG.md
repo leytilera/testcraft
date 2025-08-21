@@ -9,3 +9,4 @@
 - Added Natura
 - Added NotEnoughCats
 - Added Mo Creatures
+- Added BadMobs

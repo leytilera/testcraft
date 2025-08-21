@@ -2828,6 +2828,20 @@
         {
           "file": {
             "installer": "internal.dir:mods",
+            "link": "https://cdn.modrinth.com/data/2NEKo1EX/versions/atwtQ416/BadMobs-1.0.1-1.7.10.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-badmobs",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
             "link": "https://github.com/makamys/CoreTweaks/releases/download/0.3.3.2/CoreTweaks-1.7.10-0.3.3.2+nomixin.jar"
           },
           "options": [
