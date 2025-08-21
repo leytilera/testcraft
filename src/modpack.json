@@ -539,26 +539,6 @@
         {
           "file": {
             "installer": "internal.dir:mods",
-            "link": "https://edge.forgecdn.net/files/2235/481/Eureka-1.7.10-3.0.2.jar"
-          },
-          "meta": {
-            "cf-file": "2235481",
-            "name": "Eureka",
-            "url": "https://www.curseforge.com/minecraft/mc-mods/eureka",
-            "cf-project": "222995"
-          },
-          "options": [
-            "required",
-            "client",
-            "server",
-            "included"
-          ],
-          "id": "222995",
-          "type": "mod"
-        },
-        {
-          "file": {
-            "installer": "internal.dir:mods",
             "link": "https://edge.forgecdn.net/files/2719/376/Carpenter's Blocks v3.3.8.2 - MC 1.7.10.jar"
           },
           "meta": {
