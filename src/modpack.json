@@ -2854,6 +2854,20 @@
         {
           "file": {
             "installer": "internal.dir:mods",
+            "link": "https://cdn.modrinth.com/data/f9biq8WE/versions/Qp8ki9U1/MoCreatures-Legacy-Final-1.2.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-mocreatures",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
             "link": "https://edge.forgecdn.net/files/5881/330/NotEnoughPets-1.7.10-2.4.1.jar"
           },
           "options": [
