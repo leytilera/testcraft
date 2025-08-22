@@ -2856,6 +2856,20 @@
         {
           "file": {
             "installer": "internal.dir:mods",
+            "link": "https://edge.forgecdn.net/files/4363/437/netherlicious-3.2.8.jar"
+          },
+          "options": [
+            "server",
+            "client",
+            "required",
+            "included"
+          ],
+          "id": "mod-netherlicious",
+          "type": "mod"
+        },
+        {
+          "file": {
+            "installer": "internal.dir:mods",
             "link": "https://github.com/makamys/CoreTweaks/releases/download/0.3.3.2/CoreTweaks-1.7.10-0.3.3.2+nomixin.jar"
           },
           "options": [
